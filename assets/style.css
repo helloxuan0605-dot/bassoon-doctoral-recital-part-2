@@ -24,6 +24,7 @@ nav a:hover { text-decoration: underline; }
 .eyebrow { margin: 0 0 24px; font-size: 16px; }
 h1 { font-family: "Yu Mincho", "Hiragino Mincho ProN", Georgia, serif; font-size: 44px; font-weight: 500; line-height: 1.65; margin: 0 0 24px; overflow-wrap: anywhere; }
 h1 span { display: block; }
+h1 .title-unit { display: inline-block; }
 .announcement { margin: 0 0 32px; font-size: 16px; }
 .event-details { display: flex; flex-wrap: wrap; gap: 20px 64px; padding-top: 24px; border-top: 1px solid #ffffff70; margin: 0; max-width: 620px; }
 .event-details div { display: flex; gap: 24px; }
